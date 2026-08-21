@@ -145,11 +145,11 @@ export default function Page() {
 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
 <div className="space-y-2">
 <label className="font-label-md text-label-md text-primary tracking-widest uppercase">Full Name</label>
-<input className="w-full bg-[#F4F1EC] border-none border-b-2 border-outline-variant focus:border-secondary focus:ring-0 transition-all py-4 font-body-md" placeholder="Johnathan Doe" type="text" required value={name} onChange={e => setName(e.target.value)}/>
+<input className="w-full bg-[#F4F1EC] border-none border-b-2 border-outline-variant focus:border-secondary focus:ring-0 transition-all py-4 font-body-md" placeholder="Arjun Nambiar" type="text" required value={name} onChange={e => setName(e.target.value)}/>
 </div>
 <div className="space-y-2">
 <label className="font-label-md text-label-md text-primary tracking-widest uppercase">Email Address</label>
-<input className="w-full bg-[#F4F1EC] border-none border-b-2 border-outline-variant focus:border-secondary focus:ring-0 transition-all py-4 font-body-md" placeholder="john@studio.com" type="email" required value={email} onChange={e => setEmail(e.target.value)}/>
+<input className="w-full bg-[#F4F1EC] border-none border-b-2 border-outline-variant focus:border-secondary focus:ring-0 transition-all py-4 font-body-md" placeholder="arjun@gmail.com" type="email" required value={email} onChange={e => setEmail(e.target.value)}/>
 </div>
 </div>
 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
