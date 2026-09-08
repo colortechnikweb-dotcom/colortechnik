@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import Link from "next/link";
 import TextType from "@/components/TextType";
 import AssociatedBrands from "@/components/AssociatedBrands";
-
+import MobileServiceCards from "@/components/MobileServiceCards";
 
 export default function Page() {
   useEffect(() => {
@@ -128,9 +128,10 @@ export default function Page() {
   <div className="max-w-[1440px] mx-auto px-grid-margin">
     <div className="flex justify-between items-end mb-12 reveal">
       <h2 className="font-headline-md text-headline-md">Services we provide</h2>
-
     </div>
-    <div className="grid grid-cols-1 md:grid-cols-5 gap-6 reveal">
+    
+    {/* Desktop View */}
+    <div className="hidden md:grid grid-cols-5 gap-6 reveal">
       {/* Service 1 */}
       <div className="group cursor-pointer">
         <div className="relative w-full aspect-square rounded-2xl overflow-hidden mb-6">
@@ -176,6 +177,11 @@ export default function Page() {
         <h3 className="font-subheading-lg text-subheading-lg mb-2">Facade Lighting</h3>
         <p className="font-body-md text-white/70">Accentuate architecture with precision lighting that creates striking night-time impressions.</p>
       </div>
+    </div>
+
+    {/* Mobile View */}
+    <div className="md:hidden reveal">
+      <MobileServiceCards />
     </div>
   </div>
 </section>
