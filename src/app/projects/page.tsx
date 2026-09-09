@@ -97,191 +97,191 @@ export default function Page() {
 
         {/*  Project Grid (Asymmetric Editorial Layout)  */}
         <section className="py-section-gap px-grid-margin max-w-[1440px] mx-auto bg-transparent">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-grid-gutter transition-all duration-500">
+          <div className="grid grid-cols-2 md:grid-cols-12 gap-3 md:gap-grid-gutter transition-all duration-500">
 
             {/*  Residential  */}
             {(filter === "All" || filter === "Residential") && (
-              <div className="md:col-span-8 group relative overflow-hidden project-card reveal-up h-[600px] rounded-lg">
+              <div className="col-span-1 md:col-span-8 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[600px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="/project-new-1.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Residential Projects</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Beautiful lighting solutions for villas, apartments, luxury homes, penthouses, and private residences designed to create warm, elegant, and comfortable living spaces.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Residential</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Beautiful lighting solutions for villas, apartments, luxury homes, penthouses, and private residences designed to create warm, elegant, and comfortable living spaces.</p>
                 </div>
               </div>
             )}
 
             {/*  Commercial  */}
             {(filter === "All" || filter === "Commercial") && (
-              <div className="md:col-span-4 group relative overflow-hidden project-card reveal-up h-[600px] rounded-lg">
+              <div className="col-span-1 md:col-span-4 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[600px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="/project-new-2.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-8">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Commercial Projects</h3>
-                  <p className="font-body-md text-surface-variant">Complete lighting solutions for offices, corporate buildings, retail stores, shopping malls, showrooms, and business environments that improve productivity and customer experience.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-8">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Commercial</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant hidden md:block">Complete lighting solutions for offices, corporate buildings, retail stores, shopping malls, showrooms, and business environments that improve productivity and customer experience.</p>
                 </div>
               </div>
             )}
 
             {/*  Hospitality  */}
             {(filter === "All" || filter === "Hospitality") && (
-              <div className="md:col-span-5 group relative overflow-hidden project-card reveal-up h-[400px] rounded-lg">
+              <div className="col-span-1 md:col-span-5 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[400px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="/project-new-3.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-8">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Hospitality Projects</h3>
-                  <p className="font-body-md text-surface-variant">Premium lighting for hotels, resorts, restaurants, cafés, lounges, and banquet spaces that deliver memorable guest experiences through exceptional ambience.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-8">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Hospitality</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant hidden md:block">Premium lighting for hotels, resorts, restaurants, cafés, lounges, and banquet spaces that deliver memorable guest experiences through exceptional ambience.</p>
                 </div>
               </div>
             )}
 
             {/*  Industrial  */}
             {(filter === "All" || filter === "Industrial") && (
-              <div className="md:col-span-7 group relative overflow-hidden project-card reveal-up h-[400px] rounded-lg">
+              <div className="col-span-1 md:col-span-7 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[400px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="/project-new-4.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Industrial Projects</h3>
-                  <p className="font-body-md text-surface-variant">High-performance lighting systems for factories, warehouses, manufacturing plants, logistics centers, and industrial facilities focused on safety and operational efficiency.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Industrial</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant hidden md:block">High-performance lighting systems for factories, warehouses, manufacturing plants, logistics centers, and industrial facilities focused on safety and operational efficiency.</p>
                 </div>
               </div>
             )}
 
             {/*  Landscape  */}
             {(filter === "All" || filter === "Landscape") && (
-              <div className="md:col-span-6 group relative overflow-hidden project-card reveal-up h-[500px] rounded-lg">
+              <div className="col-span-1 md:col-span-6 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[500px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Landscape Lighting" src="/project-new-5.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Landscape Projects</h3>
-                  <p className="font-body-md text-surface-variant">Outdoor lighting for gardens, pathways, parks, terraces, swimming pools, and open spaces that enhance beauty while improving visibility and security.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Landscape</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant hidden md:block">Outdoor lighting for gardens, pathways, parks, terraces, swimming pools, and open spaces that enhance beauty while improving visibility and security.</p>
                 </div>
               </div>
             )}
 
             {/*  Facade  */}
             {(filter === "All" || filter === "Facade") && (
-              <div className="md:col-span-6 group relative overflow-hidden project-card reveal-up h-[500px] rounded-lg">
+              <div className="col-span-1 md:col-span-6 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[500px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="/project-new-6.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Facade Projects</h3>
-                  <p className="font-body-md text-surface-variant">Architectural lighting for building exteriors, heritage structures, commercial facades, towers, and landmarks that create stunning night-time visual appeal.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Facade</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant hidden md:block">Architectural lighting for building exteriors, heritage structures, commercial facades, towers, and landmarks that create stunning night-time visual appeal.</p>
                 </div>
               </div>
             )}
 
             {/*  Smart Lighting  */}
             {(filter === "All" || filter === "Smart Lighting") && (
-              <div className="md:col-span-5 group relative overflow-hidden project-card reveal-up h-[400px] rounded-lg">
+              <div className="col-span-1 md:col-span-5 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[400px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="/project-new-7.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-8">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Smart Lighting Projects</h3>
-                  <p className="font-body-md text-surface-variant">Automation-based lighting with intelligent controls, scheduling, dimming, scene settings, sensors, and energy-efficient management systems.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-8">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Smart Lighting</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant hidden md:block">Automation-based lighting with intelligent controls, scheduling, dimming, scene settings, sensors, and energy-efficient management systems.</p>
                 </div>
               </div>
             )}
 
             {/*  Custom Lighting  */}
             {(filter === "All" || filter === "Custom Lighting") && (
-              <div className="md:col-span-7 group relative overflow-hidden project-card reveal-up h-[400px] rounded-lg">
+              <div className="col-span-1 md:col-span-7 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[400px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="/project-new-8.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Custom Lighting Projects</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Specialized lighting concepts designed specifically for each client’s architecture, interior design, and functional requirements.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Custom Lighting</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Specialized lighting concepts designed specifically for each client’s architecture, interior design, and functional requirements.</p>
                 </div>
               </div>
             )}
 
             {/*  Heritage Projects  */}
             {(filter === "All" || filter === "Heritage Projects") && (
-              <div className="md:col-span-6 group relative overflow-hidden project-card reveal-up h-[500px] rounded-lg">
+              <div className="col-span-1 md:col-span-6 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[500px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="/project-new-9.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Heritage Projects</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Preserving history through thoughtful and delicate illumination of heritage monuments and structures.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Heritage</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Preserving history through thoughtful and delicate illumination of heritage monuments and structures.</p>
                 </div>
               </div>
             )}
 
             {/*  Architectural Projects  */}
             {(filter === "All" || filter === "Architectural Projects") && (
-              <div className="md:col-span-6 group relative overflow-hidden project-card reveal-up h-[500px] rounded-lg">
+              <div className="col-span-1 md:col-span-6 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[500px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="..." src="/project-new-10.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Architectural Projects</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Highlighting the unique forms and lines of modern and classic architecture with tailored lighting design.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Architectural</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Highlighting the unique forms and lines of modern and classic architecture with tailored lighting design.</p>
                 </div>
               </div>
             )}
 
             {/*  Added Project 1 - Hospitality  */}
             {(filter === "All" || filter === "Hospitality") && (
-              <div className="md:col-span-6 group relative overflow-hidden project-card reveal-up h-[400px] rounded-lg">
+              <div className="col-span-1 md:col-span-6 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[400px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Lounge Bar" src="/added-project-1.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Lounge Bar</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Exclusive hospitality lighting.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Lounge Bar</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Exclusive hospitality lighting.</p>
                 </div>
               </div>
             )}
 
             {/*  Added Project 2 - Residential  */}
             {(filter === "All" || filter === "Residential") && (
-              <div className="md:col-span-6 group relative overflow-hidden project-card reveal-up h-[400px] rounded-lg">
+              <div className="col-span-1 md:col-span-6 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[400px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Modern Living" src="/added-project-2.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Modern Living</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Elegant residential illumination.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Modern Living</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Elegant residential illumination.</p>
                 </div>
               </div>
             )}
 
             {/*  Added Project 3 - Custom Lighting  */}
             {(filter === "All" || filter === "Custom Lighting") && (
-              <div className="md:col-span-12 group relative overflow-hidden project-card reveal-up h-[400px] rounded-lg">
+              <div className="col-span-1 md:col-span-12 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[400px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Dynamic Ceiling" src="/added-project-3.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Dynamic Ceiling</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Custom smart lighting installation.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Dynamic Ceiling</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Custom smart lighting installation.</p>
                 </div>
               </div>
             )}
 
             {/*  Added Project 4 - Commercial  */}
             {(filter === "All" || filter === "Commercial") && (
-              <div className="md:col-span-6 group relative overflow-hidden project-card reveal-up h-[500px] rounded-lg">
+              <div className="col-span-1 md:col-span-6 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[500px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Corporate Lobby" src="/added-project-4.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Corporate Lobby</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Inviting commercial spaces.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Corporate Lobby</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Inviting commercial spaces.</p>
                 </div>
               </div>
             )}
 
             {/*  Added Project 5 - Commercial  */}
             {(filter === "All" || filter === "Commercial") && (
-              <div className="md:col-span-6 group relative overflow-hidden project-card reveal-up h-[500px] rounded-lg">
+              <div className="col-span-1 md:col-span-6 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[500px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Corporate Lobby" src="/added-project-5.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Corporate Lobby</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Expansive architectural lighting.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Corporate Lobby</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Expansive architectural lighting.</p>
                 </div>
               </div>
             )}
 
             {/*  Added Project 6 - Facade  */}
             {(filter === "All" || filter === "Facade") && (
-              <div className="md:col-span-6 group relative overflow-hidden project-card reveal-up h-[500px] rounded-lg">
+              <div className="col-span-1 md:col-span-6 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[500px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Exterior Facade" src="/added-project-6.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Exterior Facade</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Stunning architectural lighting for building exteriors.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Exterior Facade</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Stunning architectural lighting for building exteriors.</p>
                 </div>
               </div>
             )}
 
             {/*  Added Project 7 - Commercial  */}
             {(filter === "All" || filter === "Commercial" || filter === "Residential") && (
-              <div className="md:col-span-6 group relative overflow-hidden project-card reveal-up h-[500px] rounded-lg">
+              <div className="col-span-1 md:col-span-6 group relative overflow-hidden project-card reveal-up aspect-square md:aspect-auto md:h-[500px] rounded-lg">
                 <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Executive Suite" src="/added-project-7.webp" />
-                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-12">
-                  <h3 className="font-headline-md text-headline-md text-white mb-4">Executive Suite</h3>
-                  <p className="font-body-md text-surface-variant max-w-xl">Modern lighting design for luxury meeting spaces.</p>
+                <div className="project-overlay absolute inset-0 bg-primary/60 opacity-0 transition-opacity duration-500 flex flex-col justify-end p-4 md:p-12">
+                  <h3 className="font-headline-md text-sm md:text-headline-md text-white mb-1 md:mb-4">Executive Suite</h3>
+                  <p className="font-body-md text-sm md:text-base text-surface-variant max-w-xl hidden md:block">Modern lighting design for luxury meeting spaces.</p>
                 </div>
               </div>
             )}
