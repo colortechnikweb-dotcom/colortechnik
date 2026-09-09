@@ -179,6 +179,9 @@ export default function Page() {
               <svg className="absolute top-0 left-0 w-full h-full pointer-events-none hidden md:block" viewBox="0 0 1000 240" preserveAspectRatio="none" fill="none" stroke="currentColor" strokeWidth="2" strokeDasharray="8 8" style={{ color: 'rgba(255,255,255,0.15)' }}>
                 <path d="M 166.5,60 L 500,60 L 833.5,60 C 960,60 960,180 833.5,180 L 500,180 L 166.5,180" />
               </svg>
+              
+              {/* Vertical Dotted Line (Mobile Only) */}
+              <div className="absolute top-8 bottom-[120px] left-1/2 -translate-x-1/2 w-0 border-l-2 border-dashed border-white/15 md:hidden pointer-events-none z-0"></div>
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-y-12 md:gap-y-0 relative z-10">
                 {

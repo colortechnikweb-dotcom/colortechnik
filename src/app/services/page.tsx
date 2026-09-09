@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import MobileAdvancedCapabilities from '@/components/MobileAdvancedCapabilities';
 
 
 export default function Page() {
@@ -121,7 +122,7 @@ export default function Page() {
               Beyond standard offerings, we engineer custom lighting ecosystems, automation frameworks, and full-scale design installations tailored to your exact space.
             </p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+          <div className="hidden md:grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
             {/* Automation */}
             <div className="relative border border-white/10 rounded-lg flex flex-col overflow-hidden group cursor-pointer min-h-[350px] md:min-h-[400px]">
               <div className="absolute inset-0 z-0">
@@ -196,6 +197,10 @@ export default function Page() {
                 </div>
               </div>
             </div>
+          </div>
+          
+          <div className="md:hidden">
+            <MobileAdvancedCapabilities />
           </div>
         </section>
 
